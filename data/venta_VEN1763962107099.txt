@@ -1,0 +1,2 @@
+nombre=fdgsdg
+dni=132

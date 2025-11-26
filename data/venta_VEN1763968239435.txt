@@ -1,0 +1,2 @@
+nombre=sdfa
+dni=124

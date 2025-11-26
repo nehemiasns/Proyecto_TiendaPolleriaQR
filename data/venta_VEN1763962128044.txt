@@ -1,0 +1,2 @@
+nombre=dsgdgh
+dni=12344

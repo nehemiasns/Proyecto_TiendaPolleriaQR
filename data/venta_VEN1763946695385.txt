@@ -1,0 +1,2 @@
+nombre=juan
+dni=1243124

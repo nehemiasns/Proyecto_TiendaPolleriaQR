@@ -1,0 +1,47 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Ejecutar Pollería de QR (Default)",
+            "request": "launch",
+            "mainClass": "pe.edu.upeu.sysventas.MainApp",
+            "projectName": "Proyecto_TiendaCalzado",
+            "cwd": "${workspaceFolder}/Proyecto_TiendaCalzado",
+            "console": "integratedTerminal",
+            "vmArgs": "--module-path C:\\javafx-sdk-25\\lib --add-modules javafx.controls,javafx.fxml,javafx.graphics",
+            "preLaunchTask": "Compilar sin Empaquetar"
+        },
+        {
+            "type": "java",
+            "name": "Ejecutar MainApp con JAVAFX_LIB (env var)",
+            "request": "launch",
+            "mainClass": "pe.edu.upeu.sysventas.MainApp",
+            "projectName": "Proyecto_TiendaCalzado",
+            "cwd": "${workspaceFolder}/Proyecto_TiendaCalzado",
+            "console": "integratedTerminal",
+            "vmArgs": "--module-path \"${env:JAVAFX_LIB}\" --add-modules javafx.controls,javafx.fxml,javafx.graphics",
+            "preLaunchTask": "Compilar sin Empaquetar"
+        },
+        {
+            "type": "java",
+            "name": "Ejecutar JAR (Producción)",
+            "request": "launch",
+            "mainClass": "pe.edu.upeu.sysventas.MainApp",
+            "projectName": "Proyecto_TiendaCalzado",
+            "cwd": "${workspaceFolder}/Proyecto_TiendaCalzado",
+            "console": "integratedTerminal",
+            "vmArgs": "--module-path C:\\javafx-sdk-25\\lib --add-modules javafx.controls,javafx.fxml,javafx.graphics -jar target\\Proyecto_TiendaCalzado-1.0-SNAPSHOT.jar",
+            "preLaunchTask": "Compilar Proyecto"
+        },
+        {
+            "type": "java",
+            "name": "Ejecutar PruebaJasper",
+            "request": "launch",
+            "mainClass": "pe.edu.upeu.sysventas.servicio.PruebaJasper",
+            "projectName": "Proyecto_TiendaCalzado",
+            "cwd": "${workspaceFolder}/Proyecto_TiendaCalzado",
+            "console": "integratedTerminal"
+        }
+    ]
+}

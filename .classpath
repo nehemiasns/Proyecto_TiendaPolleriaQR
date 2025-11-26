@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry excluding="pe/edu/upeu/sysventas/modelo/|pe/edu/upeu/sysventas/controlador/" kind="src" path="src/main/java"/>
+	<classpathentry kind="src" path="src/main/java/pe/edu/upeu/sysventas/controlador"/>
+	<classpathentry kind="src" path="src/main/java/pe/edu/upeu/sysventas/modelo"/>
+	<classpathentry kind="src" path="src/pruebas/pe/edu/upeu/sysventas"/>
+	<classpathentry kind="lib" path="target/Polleria-QR.jar"/>
+	<classpathentry kind="lib" path="target/Proyecto_TiendaCalzado-1.0-SNAPSHOT.jar"/>
+	<classpathentry kind="output" path="target/classes"/>
+</classpath>

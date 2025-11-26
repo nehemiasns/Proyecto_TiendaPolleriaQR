@@ -1,0 +1,2 @@
+nombre=dsg
+dni=124

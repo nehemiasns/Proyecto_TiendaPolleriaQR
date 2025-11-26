@@ -1,0 +1,2 @@
+nombre=nehemias
+dni=122144

@@ -1,0 +1,2 @@
+nombre=sdg
+dni=1234

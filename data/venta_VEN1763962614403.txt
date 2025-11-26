@@ -1,0 +1,2 @@
+nombre=dsawgsadg
+dni=123124

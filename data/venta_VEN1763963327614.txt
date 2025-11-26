@@ -1,0 +1,2 @@
+nombre=dasfgas
+dni=12324

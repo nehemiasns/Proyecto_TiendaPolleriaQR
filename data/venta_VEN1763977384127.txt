@@ -1,0 +1,2 @@
+nombre=sdgsw
+dni=12412
